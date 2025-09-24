@@ -1,0 +1,6 @@
+{
+  "registry-mirrors": [
+    "https://quay.io",
+    "https://ccr.ccs.tencentyun.com"
+  ]
+}
